@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Managing the AI Workforce</title>
+    <!--
+      THE CASCADE LAYER ORDER, DECLARED BEFORE ANY STYLESHEET LOADS.
+
+      A layer takes its priority from where it is first NAMED, so whichever file happens to reach
+      the document first was deciding it. main.tsx imports `App` above its stylesheet imports, and
+      App pulls in Section.module.css, so `@layer components` was being named before Tailwind's own
+      `@layer theme, base, components, utilities` statement and ended up ranked BELOW base. Every
+      rule in Section.module.css lost to the plain `p {}` and `h2 {}` element styles: the Ocean
+      band's paragraphs rendered Ocean-on-Ocean, and section headings took the base h2 size.
+
+      Declaring the order here fixes it for good. This <style> is the first stylesheet in the
+      document, so no import order below can move a layer again.
+    -->
+    <style>@layer properties, theme, base, components, utilities;</style>
+    <script type="module" crossorigin src="./assets/index-Bizl4JKx.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/lib-CviTlfFQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/context-CFFPr-Qx.js">
+    <link rel="modulepreload" crossorigin href="./assets/with-selector-BtdqJ02r.js">
+    <link rel="stylesheet" crossorigin href="./assets/context-BOIx9gGQ.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DD5aypKP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
