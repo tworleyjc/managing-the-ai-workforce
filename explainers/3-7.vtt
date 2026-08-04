@@ -1,0 +1,38 @@
+WEBVTT
+
+NOTE
+Captions for the 3.7 explainer, "181 days to identify a breach against a 25-minute simulated
+chain". Words from `videos/explainers/3-7/SCRIPT.md`, bounds from that project's measured
+`timings.json`.
+
+Both figures are read out with the publisher and the population attached, exactly as the film
+speaks them and as `VERIFIED_FACTS.md` requires — a caption that dropped "simulated" or "six
+hundred breached organizations" would state something the source does not.
+
+1
+00:00:00.000 --> 00:00:00.600
+[music]
+
+2
+00:00:00.600 --> 00:00:04.600
+IBM studied six hundred breached organizations.
+
+3
+00:00:04.600 --> 00:00:09.500
+On average, 181 days to identify a breach.
+
+4
+00:00:10.050 --> 00:00:14.200
+Unit 42 simulated an AI-assisted attack.
+
+5
+00:00:14.200 --> 00:00:18.430
+Initial access to exfiltration: 25 minutes.
+
+6
+00:00:19.130 --> 00:00:21.600
+Simulated, not observed.
+
+7
+00:00:21.600 --> 00:00:25.650
+But it is the pace detection now has to match.

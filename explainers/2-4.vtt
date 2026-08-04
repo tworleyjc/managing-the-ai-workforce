@@ -1,0 +1,34 @@
+WEBVTT
+
+NOTE
+Captions for the 2.4 explainer, "Authority used for a request the original requester could never
+have made". Words from `videos/explainers/2-4/SCRIPT.md`, bounds from that project's measured
+`timings.json`. This film carries narration and no music bed, so there is no non-speech cue.
+
+1
+00:00:00.500 --> 00:00:04.000
+Elena asks her agent to read one invoice.
+
+2
+00:00:04.000 --> 00:00:07.060
+The agent's authority runs wider.
+
+3
+00:00:07.410 --> 00:00:12.400
+The document store checks the request against Elena's, and it matches.
+
+4
+00:00:12.400 --> 00:00:15.930
+The payment system does not check again.
+
+5
+00:00:16.330 --> 00:00:19.500
+It updates a payment Elena never requested —
+
+6
+00:00:19.500 --> 00:00:23.000
+a confused deputy: authority used for a request
+
+7
+00:00:23.000 --> 00:00:26.550
+the original requester could never have made.

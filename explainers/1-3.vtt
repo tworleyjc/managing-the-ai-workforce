@@ -1,0 +1,38 @@
+WEBVTT
+
+NOTE
+Captions for the 1.3 explainer, "Reach expanding as each tool is added".
+
+The spoken words are `videos/explainers/1-3/SCRIPT.md` verbatim. The three line bounds are the
+MEASURED ones in `videos/explainers/1-3/timings.json`, taken off the generated WAVs rather than
+estimated, so a cue never runs past the speech it belongs to. Where a line is longer than one
+readable cue it is split at its own sentence boundaries, and the split time is apportioned by
+where that sentence falls inside the measured line.
+
+1
+00:00:00.000 --> 00:00:00.600
+[music]
+
+2
+00:00:00.600 --> 00:00:04.000
+Northstar Assist starts with one credential.
+
+3
+00:00:04.000 --> 00:00:08.600
+Add read documents. Add update tickets.
+
+4
+00:00:08.600 --> 00:00:13.180
+Add send email. Add customer records.
+
+5
+00:00:13.780 --> 00:00:16.320
+The model has not changed.
+
+6
+00:00:16.870 --> 00:00:20.100
+The organization keeps handing it another connection,
+
+7
+00:00:20.100 --> 00:00:23.410
+and every one is reach an attacker could use.

@@ -1,0 +1,36 @@
+WEBVTT
+
+NOTE
+Captions for the 4.4 explainer, "Action rate against review capacity". Words from
+`videos/explainers/4-4/SCRIPT.md`, bounds from that project's measured `timings.json`.
+
+"Their illustration" stays in the caption because it is what makes the ten thousand actions an
+OWASP illustration rather than a measurement.
+
+1
+00:00:00.000 --> 00:00:00.500
+[music]
+
+2
+00:00:00.500 --> 00:00:04.400
+OWASP's finding: human oversight at machine speed
+
+3
+00:00:04.400 --> 00:00:08.160
+is physically impossible for high-throughput agents.
+
+4
+00:00:08.610 --> 00:00:12.600
+Their illustration: ten thousand actions an hour,
+
+5
+00:00:12.600 --> 00:00:14.600
+fifty reviews.
+
+6
+00:00:14.600 --> 00:00:19.250
+Half a percent of decisions actually seen.
+
+7
+00:00:19.800 --> 00:00:23.040
+Coverage does not scale with the action rate.

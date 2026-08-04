@@ -1,0 +1,41 @@
+WEBVTT
+
+NOTE
+Captions for the 3.1 explainer, "The five-step run, initiator to external effect". Words from
+`videos/explainers/3-1/SCRIPT.md`, bounds from that project's measured `timings.json`.
+
+1
+00:00:00.000 --> 00:00:00.600
+[music]
+
+2
+00:00:00.600 --> 00:00:04.200
+Every agent run has the same five steps.
+
+3
+00:00:04.200 --> 00:00:08.000
+An initiator. A plan. A tool call.
+
+4
+00:00:08.000 --> 00:00:11.600
+A resource. An external effect.
+
+5
+00:00:12.250 --> 00:00:15.500
+Controls do not sit at every step.
+
+6
+00:00:15.500 --> 00:00:19.000
+Identity and scope decide the first three.
+
+7
+00:00:19.000 --> 00:00:23.650
+The last two cross a boundary the organization does not own.
+
+8
+00:00:24.200 --> 00:00:26.200
+Once an effect leaves,
+
+9
+00:00:26.200 --> 00:00:29.980
+no control inside the run can call it back.
